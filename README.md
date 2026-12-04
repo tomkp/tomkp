@@ -24,8 +24,8 @@ I'm Tom, a software developer in London. I make maps of live data, tools for sma
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/tomkp/card-spy"><img src="shots/card-spy.webp" alt="Card Spy"></a>
-      <b><a href="https://github.com/tomkp/card-spy">Card Spy</a></b><br>
+      <a href="[https://github.com/tomkp/card-spy](https://tomkp.github.io/card-spy/)"><img src="shots/card-spy.webp" alt="Card Spy"></a>
+      <b><a href="[https://github.com/tomkp/card-spy](https://tomkp.github.io/card-spy/)">Card Spy</a></b><br>
       Desktop tool for exploring smart cards and NFC tags.
     </td>
     <td width="33%" valign="top">
